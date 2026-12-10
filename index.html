@@ -2,96 +2,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Python Lab | 2026</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<title>Python Lab | 2026</title>
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #0d1117;
-            color: #e6edf3;
-            padding: 30px 20px;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        header {
-            text-align: center;
-            padding: 55px 15px;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+    min-height: 100vh;
+}
 
-        header h1 {
-            font-size: 42px;
-            color: #58a6ff;
-            margin-bottom: 12px;
-        }
+header {
+    text-align: center;
+    padding: 65px 20px 45px;
+    background: linear-gradient(135deg, #161b22, #0d1117);
+    border-bottom: 1px solid #30363d;
+}
 
-        header p {
-            color: #8b949e;
-            line-height: 1.7;
-        }
+header h1 {
+    font-size: 42px;
+    color: #58a6ff;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
 
-        .container {
-            max-width: 900px;
-            margin: auto;
-        }
+header p {
+    color: #8b949e;
+    line-height: 1.8;
+}
 
-        .section-title {
-            margin: 25px 0;
-            font-size: 23px;
-        }
+.tag {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 8px 16px;
+    border: 1px solid #238636;
+    border-radius: 30px;
+    color: #3fb950;
+    font-size: 12px;
+}
 
-        .projects {
-            display: grid;
-            grid-template-columns:
-                repeat(auto-fit, minmax(220px, 1fr));
-            gap: 18px;
-        }
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 35px 20px;
+}
 
-        .card {
-            background: #161b22;
-            border: 1px solid #30363d;
-            border-radius: 12px;
-            padding: 22px;
-            transition: 0.3s;
-        }
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
 
-        .card:hover {
-            border-color: #58a6ff;
-            transform: translateY(-4px);
-        }
+.section-heading h2 {
+    font-size: 24px;
+}
 
-        .card h3 {
-            color: #58a6ff;
-            margin-bottom: 12px;
-        }
+.count {
+    color: #8b949e;
+    font-size: 13px;
+}
 
-        .card p {
-            color: #8b949e;
-            font-size: 14px;
-        }
+.projects {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
 
-        .status {
-            display: inline-block;
-            margin-top: 15px;
-            color: #3fb950;
-            font-size: 12px;
-        }
+.card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 23px;
+    transition: 0.25s;
+}
 
-        footer {
-            text-align: center;
-            margin-top: 60px;
-            padding: 25px;
-            border-top: 1px solid #30363d;
-            color: #8b949e;
-            font-size: 13px;
-        }
-    </style>
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #58a6ff;
+    box-shadow: 0 8px 25px #0005;
+}
+
+.number {
+    color: #8b949e;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #58a6ff;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.card p {
+    color: #8b949e;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 18px;
+    color: #d29922;
+    font-size: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 35px;
+    border-top: 1px solid #30363d;
+    color: #8b949e;
+    font-size: 13px;
+    line-height: 2;
+}
+
+footer strong {
+    color: #58a6ff;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -100,28 +152,98 @@
     <h1>PYTHON LAB</h1>
     <p>Computer Science Practical Portfolio</p>
     <p>Academic Year 2026–2027</p>
+    <span class="tag">12 PROGRAMS · PYTHON</span>
 </header>
 
 <main class="container">
 
-    <h2 class="section-title">My Programs</h2>
+    <div class="section-heading">
+        <h2>My Programs</h2>
+        <span class="count">TOTAL: 12 PROGRAMS</span>
+    </div>
 
     <div class="projects">
 
         <div class="card">
+            <div class="number">PROGRAM 01</div>
             <h3>Program 01</h3>
             <p>Python Practical Assignment</p>
             <span class="status">● Coming Soon</span>
         </div>
 
         <div class="card">
+            <div class="number">PROGRAM 02</div>
             <h3>Program 02</h3>
             <p>Python Practical Assignment</p>
             <span class="status">● Coming Soon</span>
         </div>
 
         <div class="card">
+            <div class="number">PROGRAM 03</div>
             <h3>Program 03</h3>
+            <p>Python Practical Assignment</p>
+            <span class="status">● Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <div class="number">PROGRAM 04</div>
+            <h3>Program 04</h3>
+            <p>Python Practical Assignment</p>
+            <span class="status">● Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <div class="number">PROGRAM 05</div>
+            <h3>Program 05</h3>
+            <p>Python Practical Assignment</p>
+            <span class="status">● Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <div class="number">PROGRAM 06</div>
+            <h3>Program 06</h3>
+            <p>Python Practical Assignment</p>
+            <span class="status">● Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <div class="number">PROGRAM 07</div>
+            <h3>Program 07</h3>
+            <p>Python Practical Assignment</p>
+            <span class="status">● Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <div class="number">PROGRAM 08</div>
+            <h3>Program 08</h3>
+            <p>Python Practical Assignment</p>
+            <span class="status">● Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <div class="number">PROGRAM 09</div>
+            <h3>Program 09</h3>
+            <p>Python Practical Assignment</p>
+            <span class="status">● Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <div class="number">PROGRAM 10</div>
+            <h3>Program 10</h3>
+            <p>Python Practical Assignment</p>
+            <span class="status">● Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <div class="number">PROGRAM 11</div>
+            <h3>Program 11</h3>
+            <p>Python Practical Assignment</p>
+            <span class="status">● Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <div class="number">PROGRAM 12</div>
+            <h3>Program 12</h3>
             <p>Python Practical Assignment</p>
             <span class="status">● Coming Soon</span>
         </div>
@@ -131,9 +253,11 @@
 </main>
 
 <footer>
-    <p>Python Lab 2026 | Student Portfolio</p>
-    <p>Created with Python and HTML</p>
+    <p><strong>PYTHON LAB 2026</strong></p>
+    <p>Computer Science Practical Submission</p>
+    <p>Created with HTML & CSS</p>
 </footer>
 
 </body>
 </html>
+
