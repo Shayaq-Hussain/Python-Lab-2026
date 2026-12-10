@@ -10,4 +10,4 @@ print("Original string:", st)
 print("Length of the string:", len(st))
 print("Uppercase string:",st.upper())
 print("Lowercase string:",st.lower())
-print ("Reversed string:",st[::-1]
+print ("Reversed string:",st[::-1])
